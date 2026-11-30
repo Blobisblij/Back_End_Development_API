@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Gite_API/Gite_API.csproj" />
+  <Project Path="Restaurant_API/Restaurant_API.csproj" />
 </Solution>

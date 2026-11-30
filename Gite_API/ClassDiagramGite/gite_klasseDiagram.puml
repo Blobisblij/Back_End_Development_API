@@ -1,0 +1,44 @@
+@startuml
+class Eigenaar{
+}
+class Gast{
+}
+class WerkNemer{
+}
+abstract class Gebruiker{
+}
+class Reservering{
+}
+class Gite{
+}
+class Rekening{
+}
+abstract class Accommodatie{
+}
+class Faciliteit{
+}
+class Tariven{
+}
+class Korting{
+}
+class Log{
+}
+class Belasing{
+}
+class Betaling{
+}
+Gebruiker --|> Eigenaar
+Gebruiker --|> Gast
+Gebruiker --|> WerkNemer
+Accommodatie --|> Gite
+Gebruiker "1"-r-"1,*" Log
+Rekening "1"--"0,*" Betaling
+Accommodatie "1,*"--"1,0" Reservering
+Faciliteit "0,*"--"1,*" Reservering
+Rekening "1"--"1,*" Belasing
+Tariven "1,*"--"1" Faciliteit
+Tariven "1,*"--"1" Accommodatie
+Gast "1"--"0,*" Reservering
+Rekening "1"-"1" Reservering
+Rekening "1"--"0,*" Korting
+@enduml
