@@ -1,4 +1,6 @@
-﻿namespace Restaurant_API;
+﻿using System;
+
+namespace Restaurant_API;
 
 class Program
 {
