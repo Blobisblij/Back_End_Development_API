@@ -9,5 +9,13 @@ public class Gast : Gebruiker
     public string Leeftijd { get; set; }
     public string TelefoonNummer { get; set; }
     public string Kenteken { get; set; }
-    
+
+    public Gast(string voornaam, string achternaam, string leeftijd, string telefoonNummer, int gebruikerId,string gebruikersNaam, string email)
+    :base(gebruikerId, gebruikersNaam, email)
+    {
+        Voornaam = voornaam;
+        Achternaam = achternaam;
+        Leeftijd = leeftijd;
+        TelefoonNummer = telefoonNummer;
+    }
 }

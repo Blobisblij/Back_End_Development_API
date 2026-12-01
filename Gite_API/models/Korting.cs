@@ -8,4 +8,12 @@ public class Korting
     public string Becschrijving{ get; set; }
     public float FlatDiscount { get; set; }
     public float PercentDiscount { get; set; }
+
+    public Korting(string naam, string becschrijving, float flatDiscount, float percentDiscount)
+    {
+        Naam = naam;
+        Becschrijving = becschrijving;
+        FlatDiscount = flatDiscount;
+        PercentDiscount = percentDiscount;
+    }
 }
