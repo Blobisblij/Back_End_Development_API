@@ -9,4 +9,5 @@ public class Gast : Gebruiker
     public string Leeftijd { get; set; }
     public string TelefoonNummer { get; set; }
     public string Kenteken { get; set; }
+    
 }
