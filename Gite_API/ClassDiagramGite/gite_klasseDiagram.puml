@@ -1,11 +1,10 @@
 @startuml
-class Eigenaar{
-}
+
 class Gast{
 }
-class WerkNemer{
-}
 abstract class Gebruiker{
+}
+class Werknemer{
 }
 class Reservering{
 }
@@ -17,7 +16,7 @@ abstract class Accommodatie{
 }
 class Faciliteit{
 }
-class Tariven{
+class Tarief{
 }
 class Korting{
 }
@@ -27,18 +26,25 @@ class Belasing{
 }
 class Betaling{
 }
-Gebruiker --|> Eigenaar
-Gebruiker --|> Gast
-Gebruiker --|> WerkNemer
-Accommodatie --|> Gite
+class ReserveringsRegel{
+}
+class Rechten{
+
+}
+
+Tarief "1,*"--"1" Accommodatie
+Tarief "1,*"--"1" Faciliteit
+Gebruiker <|-- Werknemer
+Gebruiker <|-- Gast
+Accommodatie <|-- Gite
+Accommodatie "0,1"--"1,0" ReserveringsRegel
+Faciliteit "1"--"1,0" ReserveringsRegel
+Reservering "1"--"1,*" ReserveringsRegel
 Gebruiker "1"-r-"1,*" Log
 Rekening "1"--"0,*" Betaling
-Accommodatie "1,*"--"1,0" Reservering
-Faciliteit "0,*"--"1,*" Reservering
 Rekening "1"--"1,*" Belasing
-Tariven "1,*"--"1" Faciliteit
-Tariven "1,*"--"1" Accommodatie
 Gast "1"--"0,*" Reservering
-Rekening "1"-"1" Reservering
+Rekening "1"--"1" Reservering
 Rekening "1"--"0,*" Korting
+Werknemer "1"--"0,*" Rechten
 @enduml
