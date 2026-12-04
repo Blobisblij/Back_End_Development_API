@@ -40,11 +40,12 @@ Accommodatie <|-- Gite
 Accommodatie "0,1"--"1,0" ReserveringsRegel
 Faciliteit "1"--"1,0" ReserveringsRegel
 Reservering "1"--"1,*" ReserveringsRegel
-Gebruiker "1"-r-"1,*" Log
+Gebruiker "1"-R-"1,*" Log
 Rekening "1"--"0,*" Betaling
 Rekening "1"--"1,*" Belasing
 Gast "1"--"0,*" Reservering
 Rekening "1"--"1" Reservering
 Rekening "1"--"0,*" Korting
-Werknemer "1"--"0,*" Rechten
+Werknemer "1"--"1" Rol
+Rol "1" --"1..*" Rechten
 @enduml
